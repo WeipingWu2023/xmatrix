@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xmatrix"
+  short_description: "深拆主题结构，用目标语言重新讲授，连接播客输出、语音跟读与反馈学习"
+  default_prompt: "用 $xmatrix 分析下面的材料，以中文拆解知识结构，再用英语自然地重新讲授，生成可录播的文稿和闭卷反馈练习。"
